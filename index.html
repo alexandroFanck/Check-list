@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>minhas tarefas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Gerenciar minhas tarefas</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#" onclick="renderCheckList()" class="centralization">Início</a></li>
+            <li><a href="#" onclick="sobre()" class="centralization">Sobre</a></li>
+            <li><a href="#" onclick="contato()" class="centralization">Contato</a></li>
+        </ul>
+    </nav>
+    <main id="main-content">
+    </main>
+    <div id="input-popup">
+        <label for="new-item">Novo Item:</label>
+        <input type="text" id="new-item" name="new-item">
+        <br>
+        <div style="text-align: right;">
+            <button onclick="addItem()">Adicionar</button>
+            <button onclick="closePopup()">Cancelar</button>
+        </div>
+    </div>
+    <button id="FAB" onclick="openPopup()">+</button>
+    <footer>
+        <p>&copy; 2025 modelo no <a href="#">github</a>, liceças se aplicam</p>
+    </footer>
+</body>
+</html>
